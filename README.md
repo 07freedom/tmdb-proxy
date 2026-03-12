@@ -1,5 +1,7 @@
 # TMDB Edge Proxy
 
+[English](#tmdb-edge-proxy) | [中文](#中文说明)
+
 A Supabase Edge Function that proxies [TMDB](https://www.themoviedb.org) API and image requests, with CORS support and in-memory caching. Deploy once, use as a fully **drop-in replacement** for `api.themoviedb.org` — no API key required on the client side.
 
 [![Deploy Status](https://github.com/07freedom/tmdb-proxy/actions/workflows/deploy.yml/badge.svg)](https://github.com/07freedom/tmdb-proxy/actions/workflows/deploy.yml)
