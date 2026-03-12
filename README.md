@@ -2,7 +2,8 @@
 
 A Supabase Edge Function that proxies [TMDB](https://www.themoviedb.org) API and image requests, with CORS support and in-memory caching. Deploy once, use as a fully **drop-in replacement** for `api.themoviedb.org` — no API key required on the client side.
 
-[![Deploy with GitHub Actions](https://img.shields.io/badge/Deploy-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](#github-actions-auto-deploy)
+[![Deploy Status](https://github.com/07freedom/tmdb-proxy/actions/workflows/deploy.yml/badge.svg)](https://github.com/07freedom/tmdb-proxy/actions/workflows/deploy.yml)
+[![Fork on GitHub](https://img.shields.io/badge/Fork-this%20repo-181717?logo=github&logoColor=white)](https://github.com/07freedom/tmdb-proxy/fork)
 
 ---
 
@@ -139,6 +140,9 @@ supabase functions serve tmdb --env-file .env
 ---
 
 # 中文说明
+
+[![Deploy Status](https://github.com/07freedom/tmdb-proxy/actions/workflows/deploy.yml/badge.svg)](https://github.com/07freedom/tmdb-proxy/actions/workflows/deploy.yml)
+[![Fork on GitHub](https://img.shields.io/badge/Fork-this%20repo-181717?logo=github&logoColor=white)](https://github.com/07freedom/tmdb-proxy/fork)
 
 ## 项目简介
 
