@@ -1,0 +1,18 @@
+# Environment variables — never commit real secrets
+.env
+.env.local
+.env.*.local
+
+# Supabase local state
+supabase/.temp/
+supabase/.branches/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
